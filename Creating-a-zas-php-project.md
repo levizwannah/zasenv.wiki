@@ -6,17 +6,25 @@ To create a php zas project, you should ensure that you have [Composer](https://
 - In that directory, open terminal or command prompt. (or probably you are already in terminal or command prompt)
 - run the command `composer create-project levizwannah/zasenv [project directory name]`. replace `[project directory name]` with your project's directory name.  
 Example:   
-![image](https://user-images.githubusercontent.com/56189552/161591748-7a8ffd87-168e-40e5-8783-90fa0233e7cc.png)
+![image](https://user-images.githubusercontent.com/56189552/161596272-0319fb92-b7f7-4594-a1c6-b379a9798c95.png)
+
 
 **Notice that we used `zasproject` instead of `zas-project` as the [project directory name]**. That's because we are following the ZAS naming convention.
 
 - You will see that your project will be created and when you look in to the project's folder, all the files in zasenv following the ZAS specification will be there.  
 
- ![image](https://user-images.githubusercontent.com/56189552/161592520-e488e88b-68e7-4f7c-8954-932971e48216.png)  
+![image](https://user-images.githubusercontent.com/56189552/161596549-9b159d81-ecfd-4e18-b711-4ea59b32c859.png)
 
 - After that, you need to update the root directory of the `zas-config.json`. To do so, open your project root folder in the terminal or command line and run `php zas update-root-path`.  
 
- ![image](https://user-images.githubusercontent.com/56189552/161593607-12895d20-7d8b-4090-89cc-191e653c9a69.png)  
+![image](https://user-images.githubusercontent.com/56189552/161596708-f8349e43-d715-448a-b956-370a69bd19ea.png)  
+Before updating the root path.
+
+![image](https://user-images.githubusercontent.com/56189552/161596898-f204e1c8-a221-4edc-b146-d395ee169d6f.png)  
+command to update the path
+
+![image](https://user-images.githubusercontent.com/56189552/161596990-fc5aa869-2c4c-4fef-844c-1239592d022c.png)  
+After updating the root path.
 
 *Incase you are wondering what the root path is, it is the directory at the top of the hierarchy in the ZAS specification (the api directory). In your project, it is the name of your project folder.*
 
